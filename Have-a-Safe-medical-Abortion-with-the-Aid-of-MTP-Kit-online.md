@@ -9,6 +9,6 @@ Order Mifepristone online just works by hindering the activities of progesterone
 Sale for Misoprostol online at discount prices has a place with the group of prostaglandin and it makes the constriction of the uterine wall of muscles. It additionally disposes of the dead embryo, placenta and fetus from the mother's womb alongside overwhelming vaginal bleeding and blood clumps. 
 
 Directions to get MTP home abortion unit 
-1.	A female ought to get 1 tablet of Mifepristone online pill (200mg) by means of the oral course. Overwhelm the entire tablet with a full glass of water. It ought to be constantly brought with a vacant stomach or following 4 hours of taking feast. 
+1.	A female ought to get 1 tablet of  (200mg) by means of the oral course. Overwhelm the entire tablet with a full glass of water. It ought to be constantly brought with a vacant stomach or following 4 hours of taking feast. 
 2.	After 2to3 days, a female ought to devour 4 tablets of cheap Misoprostol online pills (200mcg) through oral or vaginal course. In the event of vaginal technique for organization, you ought to utilize 2 to 3 drops of saline water and refined water to dodge any sort of defilement. 
 3.	After 14 days, you visit your close-by healing facility to affirm the complete end of pregnancy. Affirmation of premature birth can be analyzed by the ultrasound or sonugraphy.
